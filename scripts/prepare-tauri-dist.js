@@ -10,7 +10,6 @@ const files = [
   "index.html",
   "styles.css",
   "app.js",
-  "license-check.js",
   "optician-sans.regular.otf",
 ];
 
